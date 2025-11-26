@@ -12,7 +12,7 @@ public class dars7TakrorlashMain {
 
         int urinish = 0; // foydalanuvchi necha marta taxmin qilganini sanaydi
 
-        System.out.println("=== Guess The Number o‘yini ===");
+        System.out.println("=== Guess The Number o‘yini ");
         System.out.println("Men 1 dan 100 gacha son o‘yladim. Topib ko‘ring!");
 
         while (true) {
